@@ -1,0 +1,16 @@
+{
+  "name": "Calcul¹ — arithmétique, 1re secondaire",
+  "short_name": "Calcul¹",
+  "description": "Séries d'exercices de calcul : nombres entiers, fractions et chaînes d'opérations (PFEQ, 1re secondaire)",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f5fb",
+  "theme_color": "#0f766e",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
